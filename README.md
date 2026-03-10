@@ -13,6 +13,10 @@ This repository contains the data and scripts required to reproduce the training
 
 The repository is organized into several folders corresponding to the main stages of the workflow.
 
+**Please note. Due to GitHub's 100 MB file size restriction, the following files have been compressed into .zip format and should be extracted before use:**
+* /app/models/WeightedEnsembleClassifier.zip
+* /notebook/models/WeightedEnsembleClassifier.zip
+
 ### `ML models/training/`
 
 This folder contains the scripts used to train the individual machine learning models and to construct the final ensemble classifier. Each algorithm is implemented in a dedicated script, and an additional script is provided for building the weighted ensemble model from the trained base learners.
