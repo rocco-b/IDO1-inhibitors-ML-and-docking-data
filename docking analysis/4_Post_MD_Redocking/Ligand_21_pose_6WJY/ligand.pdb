@@ -1,0 +1,131 @@
+REMARK YASARA *************************************************************
+REMARK YASARA *                                                           *
+REMARK YASARA *                     Y  A  S  A  R  A                      *
+REMARK YASARA *                                                           *
+REMARK YASARA *   Yet Another Scientific Artificial Reality Application   *
+REMARK YASARA *                                                           *
+REMARK YASARA *       MOLECULE STRUCTURE FILE, PDB FORMAT VERSION 3       *
+REMARK YASARA * Note that this PDB format variant was introduced in 2007  *
+REMARK YASARA *    and is likely to cause problems with older software.   *
+REMARK YASARA *                                                           *
+REMARK YASARA * Just use YASARA every day to make your questions go away! *
+REMARK YASARA *                                                           *
+REMARK YASARA *                      www.YASARA.org                       *
+REMARK YASARA *                                                           *
+REMARK YASARA *************************************************************
+REMARK YASARA
+REMARK YASARA Version:           25.1.13.W.64
+REMARK YASARA Written on:        Thu Mar 05 09:22:04 2026
+REMARK YASARA Number of models:  1
+REMARK YASARA Number of atoms:   56
+REMARK YASARA Please address questions or suggestions to: Eliza@yasara.org
+REMARK YASARA
+REMARK   4 0UNK COMPLIES WITH FORMAT V. 3.0, 1-DEC-2006
+SEQRES   1 A    2  ALA UNK 
+LINK         N   ALA A   1                 C   UNK A   0                  1.55
+LINK         C   ALA A   1                 N   UNK A   2                  1.38
+ATOM      1  N   ALA A   1      61.206  51.882  15.194  1.00  0.00           N
+ATOM      2  H1  ALA A   1      61.756  52.753  15.323  1.00  0.00           H
+ATOM      3  H2  ALA A   1      60.246  52.190  14.970  1.00  0.00           H
+ATOM      4  CA  ALA A   1      61.833  51.089  14.036  1.00  0.00           C
+ATOM      5  HA  ALA A   1      61.722  50.018  14.232  1.00  0.00           H
+ATOM      6  C   ALA A   1      63.372  51.379  13.940  1.00  0.00           C
+ATOM      7  O   ALA A   1      63.906  52.055  14.802  1.00  0.00           O
+ATOM      8  CB  ALA A   1      61.051  51.466  12.754  1.00  0.00           C
+ATOM      9  HB1 ALA A   1      61.374  50.923  11.862  1.00  0.00           H
+ATOM     10  HB2 ALA A   1      61.130  52.541  12.553  1.00  0.00           H
+ATOM     11  HB3 ALA A   1      59.992  51.221  12.895  1.00  0.00           H
+HETATM   12  N   UNK A   2      64.035  51.059  12.773  1.00  0.00           N
+HETATM   13  CA  UNK A   2      65.143  51.883  12.206  1.00  0.00           C
+HETATM   14  HA  UNK A   2      64.814  52.923  12.086  1.00  0.00           H
+HETATM   15  C   UNK A   2      66.404  51.860  13.095  1.00  0.00           C
+HETATM   16  O   UNK A   2      66.929  52.926  13.353  1.00  0.00           O
+HETATM   17  OXT UNK A   2      66.838  50.774  13.439  1.00  0.00           O
+HETATM   18  C3  UNK A   2      63.779  49.987  11.971  1.00  0.00           C
+HETATM   19  O3  UNK A   2      63.010  49.081  12.221  1.00  0.00           O
+HETATM   20  N3  UNK A   2      64.507  50.105  10.816  1.00  0.00           N
+HETATM   21  C1  UNK A   2      64.249  49.301   9.613  1.00  0.00           C
+HETATM   22  H11 UNK A   2      65.195  49.087   9.103  1.00  0.00           H
+HETATM   23  H12 UNK A   2      63.598  49.857   8.927  1.00  0.00           H
+HETATM   24  H13 UNK A   2      63.753  48.358   9.882  1.00  0.00           H
+HETATM   25  C2  UNK A   2      65.424  51.240  10.830  1.00  0.00           C
+HETATM   26  H22 UNK A   2      65.200  51.933  10.010  1.00  0.00           H
+HETATM   27  H23 UNK A   2      66.458  50.886  10.757  1.00  0.00           H
+TER      28      UNK A   2 
+HETATM   29  C   UNK A   0      61.194  51.155  16.563  1.00  0.00           C
+HETATM   30  H   UNK A   0      62.176  50.690  16.685  1.00  0.00           H
+HETATM   31  C1  UNK A   0      61.090  52.140  17.788  1.00  0.00           C
+HETATM   32  O   UNK A   0      62.001  52.257  18.586  1.00  0.00           O
+HETATM   33  O1  UNK A   0      59.926  52.865  17.903  1.00  0.00           O
+HETATM   34  C2  UNK A   0      59.800  54.523  16.130  1.00  0.00           C
+HETATM   35  H21 UNK A   0      59.303  54.777  15.186  1.00  0.00           H
+HETATM   36  H22 UNK A   0      60.857  54.325  15.925  1.00  0.00           H
+HETATM   37  H23 UNK A   0      59.745  55.397  16.791  1.00  0.00           H
+HETATM   38  C3  UNK A   0      59.117  53.309  16.792  1.00  0.00           C
+HETATM   39  H32 UNK A   0      58.133  53.626  17.149  1.00  0.00           H
+HETATM   40  H33 UNK A   0      58.950  52.511  16.064  1.00  0.00           H
+HETATM   41  C4  UNK A   0      60.133  50.023  16.641  1.00  0.00           C
+HETATM   42  H42 UNK A   0      59.125  50.452  16.633  1.00  0.00           H
+HETATM   43  H43 UNK A   0      60.202  49.400  15.741  1.00  0.00           H
+HETATM   44  C5  UNK A   0      60.301  49.112  17.888  1.00  0.00           C
+HETATM   45  H52 UNK A   0      60.656  48.132  17.550  1.00  0.00           H
+HETATM   46  H53 UNK A   0      61.083  49.500  18.553  1.00  0.00           H
+HETATM   47  C6  UNK A   0      58.999  48.919  18.660  1.00  0.00           C
+HETATM   48  C7  UNK A   0      57.953  48.176  18.086  1.00  0.00           C
+HETATM   49  H7  UNK A   0      58.080  47.737  17.101  1.00  0.00           H
+HETATM   50  C8  UNK A   0      56.747  48.000  18.783  1.00  0.00           C
+HETATM   51  H8  UNK A   0      55.937  47.433  18.334  1.00  0.00           H
+HETATM   52  C9  UNK A   0      56.588  48.558  20.061  1.00  0.00           C
+HETATM   53  H9  UNK A   0      55.653  48.428  20.598  1.00  0.00           H
+HETATM   54  C10 UNK A   0      57.638  49.284  20.646  1.00  0.00           C
+HETATM   55  H10 UNK A   0      57.518  49.709  21.639  1.00  0.00           H
+HETATM   56  C11 UNK A   0      58.842  49.468  19.946  1.00  0.00           C
+HETATM   57  H11 UNK A   0      59.645  50.044  20.398  1.00  0.00           H
+CONECT    1    2    3    4   29                              
+CONECT    6    4    7   12                                   
+CONECT   12    6   13   18                                   
+CONECT   13   12   14   15   25                              
+CONECT   14   13                                             
+CONECT   15   13   16   17                                   
+CONECT   16   15                                             
+CONECT   17   15                                             
+CONECT   18   12   19   20                                   
+CONECT   19   18                                             
+CONECT   20   18   21   25                                   
+CONECT   21   20   22   23   24                              
+CONECT   22   21                                             
+CONECT   23   21                                             
+CONECT   24   21                                             
+CONECT   25   13   20   26   27                              
+CONECT   26   25                                             
+CONECT   27   25                                             
+CONECT   29    1   30   31   41                              
+CONECT   30   29                                             
+CONECT   31   29   32   33                                   
+CONECT   32   31                                             
+CONECT   33   31   38                                        
+CONECT   34   35   36   37   38                              
+CONECT   35   34                                             
+CONECT   36   34                                             
+CONECT   37   34                                             
+CONECT   38   33   34   39   40                              
+CONECT   39   38                                             
+CONECT   40   38                                             
+CONECT   41   29   42   43   44                              
+CONECT   42   41                                             
+CONECT   43   41                                             
+CONECT   44   41   45   46   47                              
+CONECT   45   44                                             
+CONECT   46   44                                             
+CONECT   47   44   48   56                                   
+CONECT   48   47   49   50                                   
+CONECT   49   48                                             
+CONECT   50   48   51   52                                   
+CONECT   51   50                                             
+CONECT   52   50   53   54                                   
+CONECT   53   52                                             
+CONECT   54   52   55   56                                   
+CONECT   55   54                                             
+CONECT   56   47   54   57                                   
+CONECT   57   56                                             
+END

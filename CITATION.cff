@@ -1,0 +1,60 @@
+cff-version: 1.2.0
+title: "Machine Learning Ensemble Model for IDO1 Virtual Screening"
+message: "If you use this repository, please cite the associated publication."
+type: software
+
+authors:
+  - family-names: "Tomarchio"
+    given-names: "Elisabetta Grazia"
+    affiliation: "University of Catania"
+    orcid: "https://orcid.org/0009-0006-6736-4361"
+ - family-names: "Buccheri"
+    given-names: "Rocco"
+    affiliation: "University of Catania"
+    orcid: "https://orcid.org/0009-0005-8966-0439"
+ - family-names: "Rescifina"
+    given-names: "Antonio"
+    affiliation: "University of Catania"
+    orcid: "https://orcid.org/0000-0001-5039-2151"
+
+repository-code: "https://github.com/USERNAME/REPOSITORY_NAME"
+
+abstract: >
+  This repository contains the datasets, scripts, and notebooks required to reproduce
+  the training of machine learning models and the construction of an ensemble
+  classifier for virtual screening of IDO1 inhibitors. It includes the curated
+  datasets, model training scripts, prediction scripts, and a Streamlit interface
+  for running predictions on new molecular datasets.
+
+keywords:
+  - cheminformatics
+  - machine learning
+  - virtual screening
+  - IDO1
+  - drug discovery
+  - ensemble learning
+
+license: "MIT"
+
+version: "1.0.0"
+date-released: 2026-03-09
+
+preferred-citation:
+  type: article
+  authors:
+   - family-names: "Tomarchio"
+    given-names: "Elisabetta Grazia"
+    affiliation: "University of Catania"
+    orcid: "https://orcid.org/0009-0006-6736-4361"
+ - family-names: "Buccheri"
+    given-names: "Rocco"
+    affiliation: "University of Catania"
+    orcid: "https://orcid.org/0009-0005-8966-0439"
+ - family-names: "Rescifina"
+    given-names: "Antonio"
+    affiliation: "University of Catania"
+    orcid: "https://orcid.org/0000-0001-5039-2151"
+  title: "A Reproducible Hierarchical Virtual Screening Framework Integrating Scaffold-Aware Machine Learning, Ensemble Docking, and Molecular Dynamics: Application to IDO1"
+  journal: "Journal Name"
+  year: 2026
+  doi: "10.xxxx/xxxxx"

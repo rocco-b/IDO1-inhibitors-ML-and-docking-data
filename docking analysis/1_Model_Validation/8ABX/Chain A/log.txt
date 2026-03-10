@@ -1,0 +1,28 @@
+              _             
+             (_)            
+   __ _ _ __  _ _ __   __ _ 
+  / _` | '_ \| | '_ \ / _` |
+ | (_| | | | | | | | | (_| |
+  \__, |_| |_|_|_| |_|\__,_|
+   __/ |                    
+  |___/                     
+
+gnina v1.3 master:97fa6bc+   Built Oct  3 2024.
+gnina is based on smina and AutoDock Vina.
+Please cite appropriately.
+
+Commandline: /home/antonio/Documenti/buccheri/gnina -r protein.pdb -l cocristallo.pdb --center_x 18.546 --center_y 37.843 --center_z 18.196 --size_x 24 --size_y 32 --size_z 24 --pose_sort_order CNNscore --cnn_rotation 15 --cnn_scoring rescore --cpu 32 --log log.txt -o docked.pdb
+Using random seed: 2131890913
+
+mode |  affinity  |  intramol  |    CNN     |   CNN
+     | (kcal/mol) | (kcal/mol) | pose score | affinity
+-----+------------+------------+------------+----------
+    1       -9.08        0.05       0.9687      6.566
+    2       -8.01        0.85       0.9486      6.759
+    3       -7.77        1.16       0.9297      6.819
+    4       -7.79        1.18       0.8374      5.883
+    5       -7.64        1.18       0.8363      6.392
+    6       -7.87        1.25       0.7899      6.368
+    7       -7.80        4.70       0.7572      6.566
+    8       -7.15        2.54       0.6913      6.437
+    9       -7.63        3.79       0.6797      6.525

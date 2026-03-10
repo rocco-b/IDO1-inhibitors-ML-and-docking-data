@@ -1,0 +1,25 @@
+# Core Scientific Stack
+streamlit
+numpy
+pandas
+scipy
+
+# Chemistry & Descriptors
+rdkit
+mordred
+
+# Machine Learning & Models
+scikit-learn
+xgboost
+joblib
+
+# Visualization
+matplotlib
+seaborn
+pillow
+
+# Database
+chembl_webresource_client
+
+# Fix for missing distutils (Python >= 3.12)
+setuptools
