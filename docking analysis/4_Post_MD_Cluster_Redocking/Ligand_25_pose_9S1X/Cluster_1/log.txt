@@ -1,0 +1,28 @@
+              _             
+             (_)            
+   __ _ _ __  _ _ __   __ _ 
+  / _` | '_ \| | '_ \ / _` |
+ | (_| | | | | | | | | (_| |
+  \__, |_| |_|_|_| |_|\__,_|
+   __/ |                    
+  |___/                     
+
+gnina v1.3 master:97fa6bc+   Built Oct  3 2024.
+gnina is based on smina and AutoDock Vina.
+Please cite appropriately.
+
+Commandline: /home/antonio/Software/gnina/gnina -r protein.pdb -l ligand.pdb --center_x 20.527 --center_y 29.556 --center_z 1.663 --size_x 30 --size_y 30 --size_z 30 --pose_sort_order CNNscore --cnn_rotation 15 --cnn_scoring rescore --cpu 32 --log log.txt -o docked.pdb
+Using random seed: -1693414940
+
+mode |  affinity  |  intramol  |    CNN     |   CNN
+     | (kcal/mol) | (kcal/mol) | pose score | affinity
+-----+------------+------------+------------+----------
+    1      -13.82       -1.01       0.9917      9.247
+    2       40.27        0.32       0.5965      7.032
+    3       -4.89        4.05       0.5725      8.314
+    4       -5.59       -1.37       0.5720      7.688
+    5       -7.10       -1.45       0.5467      8.105
+    6       -5.85        0.86       0.5019      8.015
+    7       -5.11       -0.24       0.4888      8.235
+    8       -5.17       -0.26       0.4438      7.709
+    9       44.86       -1.08       0.4000      6.258
