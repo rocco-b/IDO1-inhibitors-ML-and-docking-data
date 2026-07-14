@@ -145,5 +145,5 @@ Typical configurations may include:
 ## Citation
 If you find this article useful in your own research please cite:\
 **A Reproducible Hierarchical Virtual Screening Framework Integrating Scaffold-Aware Machine Learning, Ensemble Docking, and Molecular Dynamics: Application to IDO1**\
-Elisabetta Grazia Tomarchioᵃᵇ, Rocco Buccheriᵃ, Antonio Rescifinaᵃ\
-[doi will be applied here]
+Elisabetta Grazia Tomarchio, Rocco Buccheri, and Antonio Rescifina\
+J. Chem. Inf. Model. 2026, 66, 12, 7003–7020; https://doi.org/10.1021/acs.jcim.6c00967
